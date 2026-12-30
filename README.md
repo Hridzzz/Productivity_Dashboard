@@ -61,3 +61,18 @@
 - **Low-Latency Local Networking:** Direct raw TCP sockets (port `5000`) with `todo.local` mDNS discovery for fast bidirectional syncing without HTTP polling overhead.
 
 <p align="right">(<a href="#readme-top">back to
+
+  ### Hardware & Wiring
+
+<p align="center">
+  <img src="images/esp32.jpg" alt="ESP32 DevKit V1" width="220" />
+  <img src="images/oled.jpg" alt="SH1106 128x64 OLED" width="220" />
+  <img src="images/rotary.jpg" alt="KY-040 Rotary Encoder" width="220" />
+</p>
+
+| Component | Pin | ESP32 DevKit V1 |
+| :--- | :--- | :--- |
+| SH1106 OLED (128×64 I²C) | VCC / GND | 3.3V / GND |
+| SH1106 OLED (128×64 I²C) | SDA / SCL | GPIO 21 / GPIO 22 |
+| KY-040 Rotary Encoder | + / GND | 3.3V / GND |
+| KY-040 Rotary Encoder | CLK / DT / SW | GPIO 32 / GPIO 33 / GPIO 25 |
