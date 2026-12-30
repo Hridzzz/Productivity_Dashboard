@@ -120,7 +120,7 @@ class App(customtkinter.CTk):
 
         self.current_todo = self.tasks.get_todo_dict()
 
-        # Start Spotify polling in the background
+        # Start a Spotify polling instance in the background
         threading.Thread(target=self.spotify_loop, daemon=True).start()
 
     def create_task(self):
