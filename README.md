@@ -118,10 +118,16 @@ python main.py
 4. **Configure API Credentials:**
       Create an app from the developer dashboard of Spotify and then collect your "Client Secret" and "Client ID". Afterwards, Copy .env.example to .env and fill in your credentials-->
 ```sh
-SPOTIPY_CLIENT_ID=your_client_id_here
-SPOTIPY_CLIENT_SECRET=your_client_secret_here
-SPOTIPY_REDIRECT_URI=http://localhost:8888/callback or 
+SPOTIPY_CLIENT_ID="your_client_id_here"
+SPOTIPY_CLIENT_SECRET="your_client_secret_here"
+SPOTIPY_REDIRECT_URI="http://localhost:8888/callback" or "http://127.0.0.1:8888/callback" 
   ```
+5. **Fill in WiFi Credentials:** Enter your WiFi Credentials in main.cpp
+6. **Flash ESP32:** Flash your ESP32 with PlatformIO (you can use the Arduino IDE but the code must be altered)
+7. **Run main.py**
+```sh
+python main.py
+```
 
 
 [Spotipy-badge]: https://img.shields.io/badge/Spotipy-1ED760?style=for-the-badge&logo=spotify&logoColor=white
