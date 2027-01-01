@@ -7,7 +7,7 @@
 <table align="center">
   <tr>
     <td align="center"><img src="images/GIF2.gif" alt="ESP32 OLED Demo" width="380" /></td>
-    <td align="center"><img src="images/Gif-1.gif" alt="Python GUI Demo" width="380" /></td>
+    <td align="center"><img src="images/GIf-1.gif" alt="Python GUI Demo" width="380" /></td>
   </tr>
   <tr>
     <td align="center"><b>ESP32 OLED & Rotary Encoder</b></td>
