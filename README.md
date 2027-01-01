@@ -36,21 +36,10 @@
         <li><a href="#installation">Installation</a></li>
       </ul>
     </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
+    
   </ol>
 </details>
 
-<!-- ABOUT THE PROJECT -->
-## About The Project
-
-[![Productivity Dashboard Demo][product-screenshot]](https://github.com/Hridzzz/Productivity_Dashboard)
-
-**Productivity Dashboard** keeps your daily desk workflow off your phone and off cluttered browser tabs. It combines a **Python desktop companion app** (`customtkinter`) with an **ESP32 DevKit V1 hardware controller** connected to a 128×64 SH1106 OLED display and a KY-040 rotary encoder.
 
 ### Key Features
 - **Live Spotify Sync:** Polls active playback via `spotipy` and pushes JSON updates over local Wi-Fi only when tracks or states change.
