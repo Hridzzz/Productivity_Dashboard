@@ -1,24 +1,23 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
 
-<br />
-<div align="center">
-  <h3 align="center">Productivity Dashboard</h3>
+<!-- ABOUT THE PROJECT -->
+## About The Project
 
-  <p align="center">
-    A hardware-synced desk workflow coordinator pairing an ESP32 OLED controller (KY-040 rotary encoder) with a Python CustomTkinter desktop GUI and live Spotify playback status.
-    <br />
-    <a href="https://github.com/Hridzzz/Productivity_Dashboard"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/Hridzzz/Productivity_Dashboard#usage">View Demo</a>
-    &middot;
-    <a href="https://github.com/Hridzzz/Productivity_Dashboard/issues/new?labels=bug">Report Bug</a>
-    &middot;
-    <a href="https://github.com/Hridzzz/Productivity_Dashboard/issues/new?labels=enhancement">Request Feature</a>
-  </p>
-</div>
+<table align="center">
+  <tr>
+    <td align="center"><img src="images/GIF2.gif" alt="ESP32 OLED Demo" width="380" /></td>
+    <td align="center"><img src="images/Gif-1.gif" alt="Python GUI Demo" width="380" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>ESP32 OLED & Rotary Encoder</b></td>
+    <td align="center"><b>CustomTkinter Desktop GUI</b></td>
+  </tr>
+</table>
 
+**Productivity Dashboard** keeps your daily desk workflow...
+
+**Productivity Dashboard** keeps your daily desk workflow off your phone and off cluttered browser tabs. It combines a **Python desktop companion app** (`customtkinter`) with an **ESP32 DevKit V1 hardware controller** connected to a 128×64 SH1106 OLED display and a KY-040 rotary encoder.
 <!-- TABLE OF CONTENTS -->
 <details>
   <summary>Table of Contents</summary>
