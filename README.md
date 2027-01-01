@@ -15,9 +15,8 @@
   </tr>
 </table>
 
-**Productivity Dashboard** keeps your daily desk workflow...
 
-**Productivity Dashboard** keeps your daily desk workflow off your phone and off cluttered browser tabs. It combines a **Python desktop companion app** (`customtkinter`) with an **ESP32 DevKit V1 hardware controller** connected to a 128×64 SH1106 OLED display and a KY-040 rotary encoder.
+**Productivity Dashboard** keeps your daily desk workflow off your phone and off cluttered browser tabs. It combines a **Python desktop companion app** (`customtkinter`) with an **ESP32 Development Board** connected to a 128×64 SH1106 OLED display and a rotary encoder.
 <!-- TABLE OF CONTENTS -->
 <details>
   <summary>Table of Contents</summary>
